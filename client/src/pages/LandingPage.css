@@ -1,0 +1,47 @@
+.landing-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+}
+
+.landing-page__header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.landing-page__title {
+  margin: 0 0 32px;
+  font-size: 48px;
+  font-weight: 700;
+  color: #5eb1ff;
+}
+
+.landing-page__search-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 16px;
+  text-align: left;
+}
+
+.landing-page__search-input {
+  width: 100%;
+  padding: 8px 0;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+}
+
+.landing-page__search-input::placeholder {
+  color: #aaa;
+}
+
+.landing-page__list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding-top: 24px;
+  border-top: 1px solid #e5e5e5;
+}
